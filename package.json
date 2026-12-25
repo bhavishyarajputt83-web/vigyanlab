@@ -1,0 +1,23 @@
+{
+  "author": "Bhavishya Rajput",
+  "description": "Free open-source Hindi + English interactive science explorer: periodic table and science quiz for students.",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "science",
+    "education",
+    "periodic-table",
+    "quiz",
+    "hindi",
+    "students"
+  ],
+  "license": "MIT",
+  "name": "vigyanlab",
+  "scripts": {
+    "start": "npx --yes serve . -l 8080",
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

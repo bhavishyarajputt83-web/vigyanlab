@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VigyanLab — विज्ञान प्रयोगशाला | Hindi + English Science Explorer</title>
+<meta name="description" content="Free open-source interactive periodic table and science quiz in Hindi and English for students.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <img src="assets/logo.svg" alt="VigyanLab logo" width="48" height="48">
+  <div>
+    <h1>VigyanLab <span class="hi">विज्ञान प्रयोगशाला</span></h1>
+    <p>Interactive periodic table &amp; science quiz — Hindi + English, free for every student.</p>
+  </div>
+  <button id="langToggle" type="button" aria-label="Toggle language">हिन्दी / English</button>
+</header>
+
+<nav>
+  <button type="button" data-tab="table" class="tab active">🧪 <span data-i18n="table">Periodic Table · आवर्त सारणी</span></button>
+  <button type="button" data-tab="quiz" class="tab">❓ <span data-i18n="quiz">Science Quiz · विज्ञान प्रश्नोत्तरी</span></button>
+</nav>
+
+<main>
+  <section id="tab-table">
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search: gold / सोना / Au / 79" aria-label="Search elements">
+      <select id="category" aria-label="Filter by category"></select>
+    </div>
+    <div id="grid" class="grid" role="grid" aria-label="Periodic table"></div>
+    <aside id="detail" class="detail" hidden></aside>
+  </section>
+
+  <section id="tab-quiz" hidden>
+    <div class="controls">
+      <select id="quizCategory" aria-label="Quiz category">
+        <option value="all">All · सभी</option>
+        <option value="physics">Physics · भौतिकी</option>
+        <option value="chemistry">Chemistry · रसायन</option>
+        <option value="biology">Biology · जीव विज्ञान</option>
+        <option value="space">Space · अंतरिक्ष</option>
+      </select>
+      <button id="startQuiz" type="button">Start Quiz · शुरू करें</button>
+      <span id="score" aria-live="polite"></span>
+    </div>
+    <div id="quizBox" class="quiz"></div>
+  </section>
+</main>
+
+<footer>
+  <p>VigyanLab is free and open source (MIT). Made for students — <span class="hi">हर विद्यार्थी के लिए मुफ़्त।</span></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
